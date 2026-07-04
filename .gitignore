@@ -1,0 +1,2 @@
+# advisory lock files created by scripts/lock.sh should never be committed
+*.lock
